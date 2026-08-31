@@ -506,14 +506,6 @@ streamlit run main.py --logger.level=debug
 - [ ] **Docker Containerization**: Package for easy deployment
 - [ ] **Kubernetes Orchestration**: Deploy on cloud platforms (AWS, GCP, Azure)
 
----
-
-## License
-
-See the [LICENSE](LICENSE) file for licensing information.
-
----
-
 ## Support & Contributions
 
 For issues, questions, or contributions:
@@ -521,8 +513,6 @@ For issues, questions, or contributions:
 1. **Report Issues**: Create an issue with detailed reproduction steps
 2. **Suggest Features**: Open a feature request with use case details
 3. **Contributing**: Fork the repository, create a feature branch, and submit a pull request
-
----
 
 ## Disclaimer
 
@@ -542,5 +532,4 @@ For sensitive inquiries, always escalate to appropriate human representatives.
 - **Chroma**: For efficiently managing and querying vectorized data.
 
 ---
-#   R A G _ B a s e d _ C o l l e g e _ C h a t b o t  
- 
+#
